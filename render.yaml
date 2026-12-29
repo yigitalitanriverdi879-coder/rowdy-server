@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: rowdy-and-rotten
+    runtime: node
+    region: frankfurt
+    plan: free
+    buildCommand: "true"
+    startCommand: node server.js
+    healthCheckPath: /health
